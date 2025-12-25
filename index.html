@@ -41,7 +41,42 @@
             </select>
 
             <p id="errorMsg" class="text-red-600 mt-2 hidden"></p>
+
+            <!-- RIGHT: MAIN WEATHER CARD -->
+            <div class="md:w-[70%] w-full
+                bg-white/70 backdrop-blur
+                rounded-2xl p-8 shadow">
+
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="text-2xl font-semibold">Weather Details</h2>
+                    <button id="unitToggle" class="text-sm bg-gray-200 px-3 py-1 rounded">
+                        °F
+                    </button>
+                </div>
+
+                <div class="flex justify-between items-center mb-6">
+                    <div>
+                        <p id="temp" class="text-6xl font-bold leading-none"></p>
+                        <p id="date" class="text-xl mt-2"></p>
+                    </div>
+
+                    <img id="weatherIcon" class="h-28" />
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-8 text-lg">
+
+                    <div>🏙️ City: <span id="cityName">-</span></div>
+                    <div>🌤️ Condition: <span id="condition">-</span></div>
+                    <div>💧 Humidity: <span id="humidity">-</span></div>
+                    <div>🌬️ Wind: <span id="wind">-</span></div>
+
+                </div>
+
+                <p id="tempAlert" class="text-red-600 font-semibold mt-4 hidden"></p>
+            </div>
         </div>
+
+    </div>
 
 </body>
 
